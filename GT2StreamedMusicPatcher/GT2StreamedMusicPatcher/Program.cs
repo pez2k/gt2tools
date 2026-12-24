@@ -9,7 +9,7 @@ namespace GT2.StreamedMusicPatcher
         {
             if (args.Length != 2)
             {
-                Console.WriteLine("Usage: GT2StreamedMusicPatcher.exe <xa-interleaver CSV file> <GT2 executable>");
+                Console.WriteLine("Usage: GT2StreamedMusicPatcher <xa-interleaver CSV log> <GT2 executable>");
                 return;
             }
 
